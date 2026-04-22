@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-20T12:54:45 IST" name="Demoblaze Suite" finished-at="2026-04-20T12:55:15 IST" duration-ms="30729">
+    <groups>
+    </groups>
+    <test started-at="2026-04-20T12:54:45 IST" name="Demoblaze Tests" finished-at="2026-04-20T12:55:15 IST" duration-ms="30729">
+      <class name="TestCase.CategoryTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:TestCase.CategoryTest@7ce3cb8e]" started-at="2026-04-20T12:55:05 IST" name="setup" finished-at="2026-04-20T12:55:15 IST" duration-ms="9603" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLaptopCategory()[pri:0, instance:TestCase.CategoryTest@7ce3cb8e]" started-at="2026-04-20T12:55:15 IST" name="verifyLaptopCategory" finished-at="2026-04-20T12:55:15 IST" duration-ms="296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLaptopCategory -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCase.CategoryTest@7ce3cb8e]" started-at="2026-04-20T12:55:15 IST" name="tearDown" finished-at="2026-04-20T12:55:15 IST" duration-ms="178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCase.CategoryTest -->
+      <class name="TestCase.LoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:TestCase.LoginTest@36c88a32]" started-at="2026-04-20T12:54:45 IST" name="setup" finished-at="2026-04-20T12:54:49 IST" duration-ms="4414" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLogin()[pri:0, instance:TestCase.LoginTest@36c88a32]" started-at="2026-04-20T12:54:49 IST" name="testLogin" finished-at="2026-04-20T12:54:53 IST" duration-ms="3663" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCase.LoginTest@36c88a32]" started-at="2026-04-20T12:54:53 IST" name="tearDown" finished-at="2026-04-20T12:54:53 IST" duration-ms="194" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCase.LoginTest -->
+      <class name="TestCase.CartTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:TestCase.CartTest@10e92f8f]" started-at="2026-04-20T12:54:53 IST" name="setup" finished-at="2026-04-20T12:54:57 IST" duration-ms="3554" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testCartFunctionality()[pri:0, instance:TestCase.CartTest@10e92f8f]" started-at="2026-04-20T12:54:57 IST" name="testCartFunctionality" finished-at="2026-04-20T12:55:05 IST" duration-ms="8281" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCartFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCase.CartTest@10e92f8f]" started-at="2026-04-20T12:55:05 IST" name="tearDown" finished-at="2026-04-20T12:55:05 IST" duration-ms="249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCase.CartTest -->
+    </test> <!-- Demoblaze Tests -->
+  </suite> <!-- Demoblaze Suite -->
+</testng-results>
